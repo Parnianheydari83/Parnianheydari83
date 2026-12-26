@@ -1,9 +1,8 @@
 # 💫 About Me:
 ## Hi, I'm Nian! 👨‍💻
 
-- 🎓 Computer Engineering student focused on **Artificial Intelligence**
-- 🧠 Deeply interested in **Large Language Models** and using AI to advance **human health**
-- 🌱 I’m currently exploring LLM models and health‑tech projects
+- 🎓 Msc student in **Artificial Intelligence and Robotics**
+
 
 
 ## 🌐 Socials:
